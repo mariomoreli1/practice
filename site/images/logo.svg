@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#fdf0ee"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#c94f3a" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- stylized S shape / game controller hint -->
+  <path d="M72 68 C72 56 88 50 100 50 C118 50 130 62 130 76 C130 90 118 96 100 100 C82 104 70 112 70 126 C70 140 82 150 100 150 C118 150 130 142 130 130"
+    fill="none" stroke="#c94f3a" stroke-width="10" stroke-linecap="round"/>
+  <!-- decorative dots -->
+  <circle cx="68" cy="100" r="4" fill="#c94f3a" opacity="0.35"/>
+  <circle cx="132" cy="100" r="4" fill="#c94f3a" opacity="0.35"/>
+  <!-- small year label -->
+  <text x="100" y="178" text-anchor="middle" font-family="serif" font-size="12" fill="#c94f3a" letter-spacing="3" font-style="italic">2025</text>
+</svg>
